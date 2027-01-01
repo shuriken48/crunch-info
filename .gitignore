@@ -1,0 +1,12 @@
+# Local pointer back to the editing session. Not part of the project.
+README.txt
+
+# Local checks
+test/
+*.test.js
+*.test.mjs
+
+# OS and tooling
+.DS_Store
+*.log
+node_modules/
