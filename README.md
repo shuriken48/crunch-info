@@ -5,10 +5,12 @@ A [Violentmonkey](https://violentmonkey.github.io/) userscript for Crunchyroll s
 | | |
 | --- | --- |
 | Script | [`crunch-info.user.js`](crunch-info.user.js) |
-| Version | 1.0.15 |
+| Version | 1.0.16 |
 | License | [MIT](LICENSE) |
+| Source | [github.com/shuriken48/crunch-info](https://github.com/shuriken48/crunch-info) |
+| Issues | [github.com/shuriken48/crunch-info/issues](https://github.com/shuriken48/crunch-info/issues) |
 | Runs on | `https://www.crunchyroll.com/series/*` and locale paths such as `/fr/series/*` |
-| Grants | `GM_xmlhttpRequest`, `GM_setValue`, `GM_getValue`, `GM_deleteValue`, `unsafeWindow` |
+| Grants | `GM_xmlhttpRequest`, `GM_setValue`, `GM_getValue`, `GM_deleteValue`, `GM_listValues`, `GM_addStyle`, `unsafeWindow` |
 
 There is no build step or package manager. The script is a single self-contained JavaScript file. History of behavior changes is in [CHANGELOG.md](CHANGELOG.md).
 
@@ -31,12 +33,15 @@ The panel header is the series name from the page, plus AniList and MyAnimeList 
 ## Install
 
 1. Install [Violentmonkey](https://violentmonkey.github.io/).
-2. Open `crunch-info.user.js`. Violentmonkey offers to install a local `.user.js` file, or paste the file into a new script in the dashboard.
+2. Install from the raw script URL, or open `crunch-info.user.js` and accept the install prompt:
+
+   `https://raw.githubusercontent.com/shuriken48/crunch-info/refs/heads/main/crunch-info.user.js`
+
 3. Allow the grants and the connections to `graphql.anilist.co`, `api.jikan.moe`, and `myanimelist.net` if the manager asks.
 4. Confirm the script is enabled.
 5. Open a series page, for example [Demon Slayer](https://www.crunchyroll.com/series/GY8VEQ95Y/demon-slayer-kimetsu-no-yaiba).
 
-To update later, replace the script in Violentmonkey with the current file and reload the page.
+Violentmonkey can pick up later updates from the `@updateURL` in the script header. That URL is the same raw file on `main`.
 
 ## Use
 

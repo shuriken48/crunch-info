@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.16
+
+- Add author, support, homepage, download, and update headers so Violentmonkey can install and update the script from GitHub.
+
 ## 1.0.15
 
 - Make the INFO button background semi-transparent so the series image shows through. The open state stays the solid Watch-button orange.

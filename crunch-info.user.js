@@ -1,10 +1,15 @@
 // ==UserScript==
 // @name         Crunch Info
 // @namespace    crunch-info
-// @version      1.0.15
+// @version      1.0.16
 // @description  INFO button on Crunchyroll series pages with your lists, AniList and MyAnimeList ratings, status, next episode, and progress.
+// @author       shuriken48
 // @icon         https://www.crunchyroll.com/build/assets/img/favicons/favicon-v2-96x96.png
 // @license      MIT
+// @supportURL   https://github.com/shuriken48/crunch-info/issues
+// @homepageURL  https://github.com/shuriken48/crunch-info
+// @downloadURL  https://raw.githubusercontent.com/shuriken48/crunch-info/refs/heads/main/crunch-info.user.js
+// @updateURL    https://raw.githubusercontent.com/shuriken48/crunch-info/refs/heads/main/crunch-info.user.js
 // @match        https://www.crunchyroll.com/series/*
 // @match        https://www.crunchyroll.com/*/series/*
 // @match        https://crunchyroll.com/series/*
@@ -15,6 +20,8 @@
 // @grant        GM_setValue
 // @grant        GM_getValue
 // @grant        GM_deleteValue
+// @grant        GM_listValues
+// @grant        GM_addStyle
 // @grant        unsafeWindow
 // @connect      graphql.anilist.co
 // @connect      api.jikan.moe
